@@ -1,0 +1,21 @@
+               output for task3_customer_churn_prediction   
+
+python model.py
+Training Model...
+
+Training Completed!
+
+Accuracy: 78.92%
+
+Classification Report:
+
+              precision    recall  f1-score   support
+
+       False       0.82      0.91      0.86      1036
+        True       0.64      0.46      0.54       373
+
+    accuracy                           0.79      1409
+   macro avg       0.73      0.68      0.70      1409
+weighted avg       0.78      0.79      0.78      1409
+
+

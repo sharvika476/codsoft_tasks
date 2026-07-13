@@ -1,0 +1,6 @@
+# Ignore datasets
+Task1_Movie_Genre_Classification/dataset/
+Task2_credit_card_fraud_detection/dataset/
+Task3_customer_churn_prediction/dataset/
+Task4_spam_sms_detection/dataset/
+Task5_Handwritten_Text_Generation/dataset/
